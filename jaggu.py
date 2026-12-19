@@ -1,5 +1,5 @@
-math_marks = 95
-science_marks = 90
+math_marks = 98
+science_marks = 95
 english_marks = 88
 
 total = math_marks + science_marks + english_marks
