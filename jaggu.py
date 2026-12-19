@@ -1,4 +1,4 @@
-math_marks = 85
+math_marks = 95
 science_marks = 90
 english_marks = 88
 
